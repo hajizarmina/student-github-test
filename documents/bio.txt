@@ -1,0 +1,12 @@
+Country: [Afghanistan]
+
+I am a student interested in technology and software development.
+
+Studies:
+Computer Science / Information Technology (or your actual major)
+
+Interests:
+Programming, Artificial Intelligence, Web Development
+
+Hobbies:
+Reading, Gaming, Watching Movies
